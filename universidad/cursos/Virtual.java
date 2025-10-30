@@ -10,6 +10,8 @@ public class Virtual implements Curso{
 
     private HashSet<Alumno> alumnos =new HashSet<>();
     private Materia materia;
+    private Aula aula;
+    
 
     @Override
     public int cantidadMaximaDeAlumnos(){
@@ -43,13 +45,13 @@ public class Virtual implements Curso{
     }
 
     @Override
-    public Aula aulaAsignada(){
-        return null;
+    public void asignarAula(Aula unAula){
+        this.aula=unAula;
     }
 
     @Override
-    public void asignarAula(Aula unAula){
-        System.out.println("Las clases virtuales no se les puede asignar aula");
+    public Aula aulaAsignada(){
+        return aula;
     }
     
     

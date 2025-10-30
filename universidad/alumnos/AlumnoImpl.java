@@ -5,5 +5,9 @@ public class AlumnoImpl implements Alumno {
     public AlumnoImpl (String nombre){
         this.nombre=nombre;
     }
+
+    public String getNombre(){
+        return nombre;
+    }
     
 }

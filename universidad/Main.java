@@ -51,16 +51,22 @@ public class Main {
         cursoVirtual.agregarAlumno(alumno4);
 
         System.out.println("Curso presencial");
-        System.out.println("Materia: " + cursoPresencial.materia());
-        System.out.println("Aula: " + cursoPresencial.aulaAsignada());
-        System.out.println("Alumnos: " + cursoPresencial.alumnos());
+        System.out.println("Materia: " + cursoPresencial.materia().getNombre());
+        System.out.println("Aula: " + cursoPresencial.aulaAsignada().getNumero());
+        for (Alumno alumno : cursoPresencial.alumnos()) {
+            System.out.print(alumno.getNombre() + " ");
+        }
+        System.out.println();
         System.out.println("Capacidad máxima: " + cursoPresencial.cantidadMaximaDeAlumnos());
         System.out.println();
 
         System.out.println("Curso virtual");
-        System.out.println("Materia: " + cursoVirtual.materia());
-        System.out.println("Aula: " + cursoVirtual.aulaAsignada());
-        System.out.println("Alumnos: " + cursoVirtual.alumnos());
+        System.out.println("Materia: " + cursoVirtual.materia().getNombre());
+        System.out.println("Aula: " + cursoVirtual.aulaAsignada().getNumero());
+        for (Alumno alumno : cursoVirtual.alumnos()) {
+            System.out.print(alumno.getNombre() + " ");
+        }
+        System.out.println();
         System.out.println("Capacidad máxima: " + cursoVirtual.cantidadMaximaDeAlumnos());
 
 

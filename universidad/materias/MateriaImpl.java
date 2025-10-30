@@ -5,5 +5,10 @@ public class MateriaImpl implements Materia{
     public MateriaImpl (String nombre){
         this.nombre=nombre;
     }
+
+    public String getNombre(){
+        return nombre;
+    }
+    
     
 }

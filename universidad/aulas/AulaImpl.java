@@ -5,4 +5,8 @@ public class AulaImpl implements Aula{
     public AulaImpl (int numero){
         this.numero=numero;
     }
+
+    public int getNumero(){
+        return numero;
+    }
 }
